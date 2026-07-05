@@ -1,0 +1,557 @@
+/* ==========================================
+            RESET
+========================================== */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:#0f172a;
+    color:#ffffff;
+    line-height:1.6;
+
+}
+
+/* ==========================================
+            HEADER
+========================================== */
+
+.header{
+
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+
+    background:#111827;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+    z-index:1000;
+
+}
+
+.navbar{
+
+    max-width:1200px;
+    margin:auto;
+
+    padding:18px 30px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+.logo{
+
+    font-size:28px;
+    font-weight:700;
+    color:#3b82f6;
+
+}
+
+.logo i{
+
+    margin-right:10px;
+
+}
+
+.nav-links{
+
+    display:flex;
+    list-style:none;
+    gap:35px;
+
+}
+
+.nav-links a{
+
+    color:#ffffff;
+    text-decoration:none;
+    transition:.3s;
+    font-size:16px;
+
+}
+
+.nav-links a:hover{
+
+    color:#3b82f6;
+
+}
+
+.nav-links .active{
+
+    color:#3b82f6;
+
+}
+
+.analyze-btn{
+
+    text-decoration:none;
+    color:#fff;
+    background:#3b82f6;
+
+    padding:12px 28px;
+
+    border-radius:40px;
+
+    transition:.3s;
+
+    font-weight:600;
+
+}
+
+.analyze-btn:hover{
+
+    background:#2563eb;
+
+    transform:translateY(-2px);
+
+}
+
+/* ==========================================
+            HERO
+========================================== */
+
+.hero{
+
+    padding:170px 10% 100px;
+
+    text-align:center;
+
+    background:linear-gradient(180deg,#0f172a,#111827);
+
+}
+
+.hero-content{
+
+    max-width:800px;
+
+    margin:auto;
+
+}
+
+.hero h1{
+
+    font-size:54px;
+
+    margin-bottom:20px;
+
+}
+
+.hero p{
+
+    color:#cbd5e1;
+
+    font-size:18px;
+
+}
+
+/* ==========================================
+        STATS SECTION
+========================================== */
+
+.stats-section{
+
+    padding:90px 10%;
+
+}
+
+.stats-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+
+    gap:30px;
+
+}
+
+.stat-card{
+
+    background:#1e293b;
+
+    border-radius:18px;
+
+    padding:35px;
+
+    text-align:center;
+
+    transition:.35s;
+
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 15px 35px rgba(59,130,246,.25);
+
+}
+
+.stat-card i{
+
+    font-size:40px;
+
+    color:#3b82f6;
+
+    margin-bottom:20px;
+
+}
+
+.stat-card h2{
+
+    font-size:40px;
+
+    margin-bottom:10px;
+
+}
+
+.stat-card p{
+
+    color:#cbd5e1;
+
+}
+/* ==========================================
+            SECTION TITLE
+========================================== */
+
+.section-title{
+
+    text-align:center;
+    margin-bottom:60px;
+
+}
+
+.section-title h2{
+
+    font-size:40px;
+    margin-bottom:15px;
+
+}
+
+.section-title p{
+
+    color:#cbd5e1;
+    font-size:17px;
+
+}
+
+/* ==========================================
+        HISTORY SECTION
+========================================== */
+
+.history-section{
+
+    padding:90px 10%;
+    background:#111827;
+
+}
+
+#historyContainer{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+
+}
+
+.history-card{
+
+    background:#1e293b;
+    padding:30px;
+    border-radius:18px;
+    border:1px solid rgba(255,255,255,.08);
+    transition:.35s;
+
+}
+
+.history-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(59,130,246,.25);
+
+}
+
+.history-header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+
+}
+
+.history-header h3{
+
+    font-size:22px;
+
+}
+
+.history-card p{
+
+    color:#cbd5e1;
+    margin-bottom:18px;
+
+}
+
+.history-card small{
+
+    color:#94a3b8;
+
+}
+
+/* ==========================================
+            RISK BADGES
+========================================== */
+
+.risk{
+
+    padding:8px 16px;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:600;
+
+}
+
+.high{
+
+    background:#dc2626;
+    color:#ffffff;
+
+}
+
+.medium{
+
+    background:#f59e0b;
+    color:#ffffff;
+
+}
+
+.low{
+
+    background:#16a34a;
+    color:#ffffff;
+
+}
+
+/* ==========================================
+        CHART SECTION
+========================================== */
+
+.chart-section{
+
+    padding:90px 10%;
+    background:#0f172a;
+
+}
+
+.chart-container{
+
+    display:grid;
+    gap:30px;
+
+}
+
+.chart-card{
+
+    background:#1e293b;
+    padding:30px;
+    border-radius:18px;
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+.chart-card h3{
+
+    margin-bottom:18px;
+
+}
+
+/* ==========================================
+        PROGRESS BAR
+========================================== */
+
+.progress{
+
+    width:100%;
+    height:18px;
+    background:#334155;
+    border-radius:20px;
+    overflow:hidden;
+
+}
+
+.progress-fill{
+
+    height:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+    font-size:13px;
+    font-weight:600;
+
+}
+
+.job{
+
+    width:42%;
+    background:#2563eb;
+
+}
+
+.phishing{
+
+    width:28%;
+    background:#dc2626;
+
+}
+
+.upi{
+
+    width:18%;
+    background:#f59e0b;
+
+}
+
+.other{
+
+    width:12%;
+    background:#16a34a;
+
+}
+/* ==========================================
+        SAFETY REMINDER SECTION
+========================================== */
+
+.reminder-section{
+
+    padding:90px 10%;
+    background:#111827;
+
+}
+
+.reminder-card{
+
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+    border-radius:20px;
+    padding:45px;
+    text-align:center;
+    color:#fff;
+
+}
+
+.reminder-card h2{
+
+    font-size:36px;
+    margin-bottom:18px;
+
+}
+
+.reminder-card p{
+
+    font-size:18px;
+    color:#e5e7eb;
+    max-width:700px;
+    margin:0 auto 30px;
+
+}
+
+.reminder-btn{
+
+    display:inline-block;
+    padding:15px 35px;
+    background:#fff;
+    color:#2563eb;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:700;
+    transition:.3s;
+
+}
+
+.reminder-btn:hover{
+
+    transform:translateY(-5px);
+    background:#f8fafc;
+
+}
+
+/* ==========================================
+                FOOTER
+========================================== */
+
+.footer{
+
+    background:#0f172a;
+    text-align:center;
+    padding:25px;
+    border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+.footer p{
+
+    color:#94a3b8;
+
+}
+
+/* ==========================================
+            RESPONSIVE DESIGN
+========================================== */
+
+@media(max-width:768px){
+
+    .section-title h2{
+
+        font-size:32px;
+
+    }
+
+    .history-header{
+
+        flex-direction:column;
+        align-items:flex-start;
+        gap:12px;
+
+    }
+
+    .reminder-card{
+
+        padding:30px 20px;
+
+    }
+
+    .reminder-card h2{
+
+        font-size:28px;
+
+    }
+
+    .reminder-card p{
+
+        font-size:16px;
+
+    }
+
+    .reminder-btn{
+
+        width:100%;
+        text-align:center;
+
+    }
+
+}

@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | ScamShield</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Dashboard CSS -->
+
+    <link rel="stylesheet" href="dashboard.css">
+
+</head>
+
+<body>
+
+    <!-- ===========================
+            HEADER
+    ============================ -->
+
+    <header class="header">
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                ScamShield
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="analyzer.html">Analyzer</a></li>
+
+                <li><a href="knowledge.html">Knowledge Base</a></li>
+
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+
+                <li><a href="about.html">About</a></li>
+
+            </ul>
+
+            <a href="analyzer.html" class="analyze-btn">
+
+                Analyze Now
+
+            </a>
+
+        </nav>
+
+    </header>
+
+    <!-- ===========================
+            HERO
+    ============================ -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>ScamShield Dashboard</h1>
+
+            <p>
+
+                Monitor your scam analysis history, track risk levels,
+                and view overall cyber safety statistics in one place.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ===========================
+            STATS CARDS
+    ============================ -->
+
+    <section class="stats-section">
+
+        <div class="stats-grid">
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-magnifying-glass-chart"></i>
+
+                <h2 id="totalAnalysis">0</h2>
+
+                <p>Total Analysis</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                <h2 id="safeCount">0</h2>
+
+                <p>Safe Messages</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-triangle-exclamation"></i>
+
+                <h2 id="warningCount">0</h2>
+
+                <p>Suspicious</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-skull-crossbones"></i>
+
+                <h2 id="highRiskCount">0</h2>
+
+                <p>High Risk</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===========================
+        RECENT ANALYSIS
+    ============================ -->
+
+    <section class="history-section">
+
+        <div class="section-title">
+
+            <h2>Recent Analysis</h2>
+
+            <p>
+
+                Your recently analyzed messages will appear here.
+
+            </p>
+
+        </div>
+
+        <div id="historyContainer" >              <!-- Analysis Card 1 -->
+
+            <div class="history-card">
+
+                </div>
+
+                <div class="history-header">
+
+                    <h3>Fake Job Offer</h3>
+
+                    <span class="risk high">82% Risk</span>
+
+                </div>
+
+                <p>
+
+                    Congratulations! You are selected.
+                    Pay ₹499 registration fee to confirm your joining.
+
+                </p>
+
+                <small>Category : Fake Job Scam</small>
+
+            </div>
+
+            <!-- Analysis Card 2 -->
+
+            <div class="history-card">
+
+                <div class="history-header">
+
+                    <h3>Internship Mail</h3>
+
+                    <span class="risk low">12% Risk</span>
+
+                </div>
+
+                <p>
+
+                    Dear Candidate,
+                    Your interview is scheduled for tomorrow.
+                    No registration fee is required.
+
+                </p>
+
+                <small>Category : Safe Message</small>
+
+            </div>
+
+            <!-- Analysis Card 3 -->
+
+            <div class="history-card">
+
+                <div class="history-header">
+
+                    <h3>Bank OTP Message</h3>
+
+                    <span class="risk medium">58% Risk</span>
+
+                </div>
+
+                <p>
+
+                    Your account will be blocked.
+                    Share your OTP immediately to verify your identity.
+
+                </p>
+
+                <small>Category : Phishing Attempt</small>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===========================
+            RISK DISTRIBUTION
+    ============================ -->
+
+    <section class="chart-section">
+
+        <div class="section-title">
+
+            <h2>Risk Distribution</h2>
+
+            <p>
+
+                Overview of different scam categories detected by ScamShield.
+
+            </p>
+
+        </div>
+
+        <div class="chart-container">
+
+            <div class="chart-card">
+
+                <h3>Fake Job Scams</h3>
+
+                <div class="progress">
+
+                    <div class="progress-fill job">
+
+                        42%
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="chart-card">
+
+                <h3>Phishing Emails</h3>
+
+                <div class="progress">
+
+                    <div class="progress-fill phishing">
+
+                        28%
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="chart-card">
+
+                <h3>UPI & QR Scams</h3>
+
+                <div class="progress">
+
+                    <div class="progress-fill upi">
+
+                        18%
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="chart-card">
+
+                <h3>Others</h3>
+
+                <div class="progress">
+
+                    <div class="progress-fill other">
+
+                        12%
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===========================
+        SAFETY REMINDER
+=========================== -->
+
+<section class="reminder-section">
+
+    <div class="reminder-card">
+
+        <i class="fa-solid fa-shield-heart"></i>
+
+        <h2>Stay Alert, Stay Safe</h2>
+
+        <p>
+
+            Never share your OTP, CVV, passwords or banking details with anyone.
+            Always verify websites before making payments and avoid clicking on
+            suspicious links received through SMS, Email or WhatsApp.
+
+        </p>
+
+        <a href="knowledge.html" class="learn-btn">
+
+            Learn More
+
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+            FOOTER
+=========================== -->
+
+<footer class="footer">
+
+    <p>
+
+        © 2026 ScamShield | Cyber Security Dashboard
+
+    </p>
+
+</footer>
+
+<!-- Dashboard JavaScript -->
+
+<script src="dashboard.js"></script>
+
+</body>
+
+</html

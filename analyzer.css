@@ -1,0 +1,718 @@
+/* ===========================================================
+                    SCAMSHIELD ANALYZER
+=========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================
+        RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#08111f;
+
+    color:#ffffff;
+
+    line-height:1.6;
+
+}
+
+/* ==========================
+      ROOT COLORS
+========================== */
+
+:root{
+
+    --primary:#2563eb;
+
+    --secondary:#0ea5e9;
+
+    --success:#16a34a;
+
+    --warning:#f59e0b;
+
+    --danger:#dc2626;
+
+    --dark:#08111f;
+
+    --card:#142235;
+
+    --border:#24364d;
+
+    --text:#ffffff;
+
+    --paragraph:#b9c3d4;
+
+    --shadow:0 12px 35px rgba(0,0,0,.35);
+
+}
+
+/* ==========================
+       COMMON
+========================== */
+
+section{
+
+    padding:80px 8%;
+
+}
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+
+img{
+
+    width:100%;
+
+}
+
+/* ==========================
+        HEADER
+========================== */
+
+.header{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    z-index:999;
+
+    background:rgba(8,17,31,.95);
+
+    backdrop-filter:blur(12px);
+
+    border-bottom:1px solid var(--border);
+
+}
+
+.navbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 8%;
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:1.6rem;
+
+    font-weight:700;
+
+    color:#3b82f6;
+
+}
+
+.logo i{
+
+    font-size:1.8rem;
+
+}
+
+.nav-links{
+
+    display:flex;
+
+    gap:35px;
+
+}
+
+.nav-links a{
+
+    transition:.3s;
+
+}
+
+.nav-links a:hover{
+
+    color:#3b82f6;
+
+}
+
+/* ==========================
+          HERO
+========================== */
+
+.hero{
+
+    padding-top:150px;
+
+    text-align:center;
+
+}
+
+.hero h1{
+
+    font-size:3.3rem;
+
+    margin-bottom:20px;
+
+}
+
+.hero p{
+
+    max-width:750px;
+
+    margin:auto;
+
+    color:var(--paragraph);
+
+    font-size:1.05rem;
+
+}
+
+/* ==========================
+      ANALYZER BOX
+========================== */
+
+.analyzer-box{
+
+    max-width:900px;
+
+    margin:auto;
+
+    background:var(--card);
+
+    padding:45px;
+
+    border-radius:20px;
+
+    border:1px solid var(--border);
+
+    box-shadow:var(--shadow);
+
+}
+
+.analyzer-box h2{
+
+    margin-bottom:10px;
+
+}
+
+.analyzer-box p{
+
+    color:var(--paragraph);
+
+    margin-bottom:35px;
+
+}
+
+.input-group{
+
+    margin-bottom:30px;
+
+}
+
+.input-group label{
+
+    display:block;
+
+    margin-bottom:12px;
+
+    font-weight:600;
+
+}
+
+select,
+
+textarea{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:15px;
+
+    background:#0b1728;
+
+    color:white;
+
+    border:1px solid var(--border);
+
+    padding:18px;
+
+    font-size:16px;
+
+}
+
+textarea{
+
+    resize:none;
+
+}
+
+textarea::placeholder{
+
+    color:#8da0b8;
+
+}
+
+#analyzeBtn{
+
+    width:100%;
+
+    border:none;
+
+    cursor:pointer;
+
+    padding:18px;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    border-radius:15px;
+
+    color:white;
+
+    background:linear-gradient(90deg,#2563eb,#0ea5e9);
+
+    transition:.3s;
+
+}
+
+#analyzeBtn:hover{
+
+    transform:translateY(-3px);
+
+}
+/* ===========================================================
+                    RESULT SECTION
+=========================================================== */
+
+.result-card{
+
+    max-width:900px;
+
+    margin:auto;
+
+    background:var(--card);
+
+    padding:40px;
+
+    border-radius:20px;
+
+    border:1px solid var(--border);
+
+    box-shadow:var(--shadow);
+
+    text-align:center;
+
+}
+
+.result-card h2{
+
+    margin-bottom:25px;
+
+}
+
+.risk-score{
+
+    margin-bottom:30px;
+
+}
+
+#riskPercentage{
+
+    display:block;
+
+    font-size:4rem;
+
+    font-weight:700;
+
+    color:var(--primary);
+
+}
+
+#riskLevel{
+
+    margin-top:10px;
+
+    font-size:1.2rem;
+
+    color:var(--paragraph);
+
+}
+
+/* ===========================================================
+                    PROGRESS BAR
+=========================================================== */
+
+.progress-bar{
+
+    width:100%;
+
+    height:16px;
+
+    background:#0b1728;
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+    border:1px solid var(--border);
+
+}
+
+#progressFill{
+
+    width:0%;
+
+    height:100%;
+
+    border-radius:50px;
+
+    background:linear-gradient(90deg,#22c55e,#f59e0b,#dc2626);
+
+    transition:width .8s ease;
+
+}
+
+/* ===========================================================
+                    REASON SECTION
+=========================================================== */
+
+.reason-card{
+
+    max-width:900px;
+
+    margin:auto;
+
+    background:var(--card);
+
+    padding:40px;
+
+    border-radius:20px;
+
+    border:1px solid var(--border);
+
+    box-shadow:var(--shadow);
+
+}
+
+.reason-card h2{
+
+    margin-bottom:25px;
+
+}
+
+#reasonList{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+#reasonList li{
+
+    background:#0b1728;
+
+    padding:15px 18px;
+
+    border-radius:12px;
+
+    border-left:5px solid var(--primary);
+
+    color:var(--paragraph);
+
+}
+
+/* ===========================================================
+                    TIPS SECTION
+=========================================================== */
+
+.tips-card{
+
+    max-width:900px;
+
+    margin:auto;
+
+    background:var(--card);
+
+    padding:40px;
+
+    border-radius:20px;
+
+    border:1px solid var(--border);
+
+    box-shadow:var(--shadow);
+
+}
+
+.tips-card h2{
+
+    margin-bottom:25px;
+
+}
+
+.tips-card ul{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.tips-card li{
+
+    background:#0b1728;
+
+    padding:15px;
+
+    border-radius:12px;
+
+    color:var(--paragraph);
+
+}
+
+/* ===========================================================
+                    SAMPLE SECTION
+=========================================================== */
+
+.sample-card{
+
+    max-width:900px;
+
+    margin:auto;
+
+    background:var(--card);
+
+    padding:40px;
+
+    text-align:center;
+
+    border-radius:20px;
+
+    border:1px solid var(--border);
+
+    box-shadow:var(--shadow);
+
+}
+
+.sample-card h2{
+
+    margin-bottom:20px;
+
+}
+
+.sample-card p{
+
+    color:var(--paragraph);
+
+    margin-bottom:30px;
+
+}
+
+#sampleBtn{
+
+    padding:16px 35px;
+
+    border:none;
+
+    cursor:pointer;
+
+    border-radius:12px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    color:white;
+
+    background:linear-gradient(90deg,#2563eb,#0ea5e9);
+
+    transition:.3s;
+
+}
+
+#sampleBtn:hover{
+
+    transform:translateY(-4px);
+
+}
+
+/* ===========================================================
+                        FOOTER
+=========================================================== */
+
+.footer{
+
+    text-align:center;
+
+    padding:35px;
+
+    background:#050b15;
+
+    color:#94a3b8;
+
+    border-top:1px solid var(--border);
+
+}
+
+/* ===========================================================
+                    RESPONSIVE
+=========================================================== */
+
+@media(max-width:992px){
+
+    .navbar{
+
+        flex-direction:column;
+
+        gap:20px;
+
+    }
+
+    .nav-links{
+
+        gap:18px;
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    section{
+
+        padding:70px 6%;
+
+    }
+
+    .hero h1{
+
+        font-size:2.4rem;
+
+    }
+
+    .analyzer-box,
+
+    .result-card,
+
+    .reason-card,
+
+    .tips-card,
+
+    .sample-card{
+
+        padding:30px;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .hero h1{
+
+        font-size:2rem;
+
+    }
+
+    #riskPercentage{
+
+        font-size:3rem;
+
+    }
+
+    #analyzeBtn,
+
+    #sampleBtn{
+
+        width:100%;
+
+    }
+
+}
+
+/* ===========================================================
+                    SCROLLBAR
+=========================================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#08111f;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563eb;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#3b82f6;
+
+}
+
+/* ===========================================================
+                    TEXT SELECTION
+=========================================================== */
+
+::selection{
+
+    background:#2563eb;
+
+    color:white;
+
+}
